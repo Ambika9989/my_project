@@ -1,0 +1,30 @@
+:root {
+  --bg: #f8f9fa; --card: #ffffff; --text: #2d3436; --primary: #6c5ce7;
+}
+[data-theme='dark'] {
+  --bg: #1a1a1a; --card: #2d2d2d; --text: #ecf0f1; --primary: #a29bfe;
+}
+
+body { background-color: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; transition: 0.3s; }
+
+.container { max-width: 900px; margin: 40px auto; padding: 20px; }
+
+.card { 
+  background: var(--card); padding: 25px; border-radius: 15px; 
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 20px;
+}
+
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+
+input { 
+  padding: 12px; border-radius: 8px; border: 1px solid #ddd; 
+  background: transparent; color: inherit;
+}
+
+.progress-bg { background: #eee; border-radius: 10px; height: 8px; width: 100%; margin: 5px 0; }
+.progress-bar { height: 100%; border-radius: 10px; transition: 0.8s ease; }
+
+.btn-save { 
+  background: var(--primary); color: white; border: none; 
+  padding: 12px 25px; border-radius: 8px; cursor: pointer; font-weight: 600;
+}
